@@ -1,0 +1,10 @@
+2026-01-18 21:01:10 INFO  server Started server on port 8080
+2026-01-18 21:02:13 WARN  auth   Failed login attempt user=bob ip=10.0.0.5
+2026-01-18 21:03:44 ERROR db     Connection timeout after 5000ms
+2026-01-18 21:04:01 INFO  api    GET /health 200 3ms
+2026-01-18 21:04:22 ERROR api    GET /users 500 Internal Server Error
+2026-01-18 21:05:10 ERROR db     Connection timeout after 5000ms
+2026-01-18 21:06:55 INFO  api    POST /users 201 8ms
+2026-01-18 21:07:02 WARN  cache  Cache miss key=session_123
+2026-01-18 21:08:17 ERROR auth   Invalid token format
+2026-01-18 21:08:30 ERROR api    POST /login 401 Unauthorized
